@@ -93,7 +93,7 @@
         <anatomicalMetadata>
 
             <identity>
-                <name>Smooth LED Lighting Control</name>
+                <name>Smooth LED Lighting</name>
                 <shortName>RS_SMOOTH_LED_LIGHTING</shortName>
                 <category>Lighting Control</category>
                 <pesType>Product Enabling Software</pesType>
@@ -112,7 +112,14 @@
             </classification>
 
             <supportedBoards>
-                <board>FPB-RA4E2</board>
+				<Toolchain >clang_arm</Toolchain >
+				<ToolchainVersion>21.1.1</ToolchainVersion>
+				<ArtifactVersion>fsp_6.5.0</ArtifactVersion>
+				<ProjectType>EXAMPLE</ProjectType>
+				<ProjectSourceType>CMAKE</ProjectSourceType>			
+				<board name="FPB-RA4E2">
+					<projectDirectory>Smooth_LED_Lighting_FPB_RA4E2</projectDirectory>
+				</board>				
             </supportedBoards>
 
             <dependencies>
