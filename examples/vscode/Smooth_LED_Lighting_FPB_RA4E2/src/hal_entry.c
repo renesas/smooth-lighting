@@ -13,7 +13,7 @@ bsp_ipc_semaphore_handle_t g_core_start_semaphore =
  **********************************************************************************************************************/
 void hal_entry(void)
 {
-	/* Call the demo */
+	/* Call the demonstration */
     extern void smooth_led_lighting_demo(void);
     smooth_led_lighting_demo();
 
