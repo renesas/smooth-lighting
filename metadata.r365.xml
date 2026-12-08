@@ -112,14 +112,13 @@
             </classification>
 
             <supportedBoards>
-				<Toolchain >clang_arm</Toolchain >
-				<ToolchainVersion>21.1.1</ToolchainVersion>
-				<ArtifactVersion>fsp_6.5.0</ArtifactVersion>
-				<ProjectType>EXAMPLE</ProjectType>
-				<ProjectSourceType>CMAKE</ProjectSourceType>			
-				<board name="FPB-RA4E2">
-					<projectDirectory>Smooth_LED_Lighting_FPB_RA4E2</projectDirectory>
-				</board>				
+				<name>FPB-RA4E2</name>
+				<projectDirectory>Smooth_LED_Lighting_FPB_RA4E2</projectDirectory>
+				<toolchain >clang_arm</toolchain>
+				<toolchainVersion>21.1.1</toolchainVersion>
+				<artifactVersion>fsp_6.5.0</artifactVersion>
+				<projectType>EXAMPLE</projectType>
+				<projectSourceType>CMAKE</projectSourceType>			
             </supportedBoards>
 
             <dependencies>
