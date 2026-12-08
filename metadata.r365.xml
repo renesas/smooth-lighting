@@ -89,9 +89,7 @@
     </discoveryMetadata>
 
     <descriptiveMetadata>
-
         <anatomicalMetadata>
-
             <identity>
                 <name>Smooth LED Lighting</name>
                 <shortName>RS_SMOOTH_LED_LIGHTING</shortName>
@@ -104,13 +102,11 @@
                     Hardware-accelerated smooth LED brightness and color-temperature control using GPT PWM outputs, GPT periodic timers, DMAC transfers, and ELC event chaining. Supports smooth transitions between predefined brightness levels while minimizing CPU utilization.
                 </summary>
             </description>
-
             <classification>
                 <domain>Lighting</domain>
                 <technology>PWM Control</technology>
                 <subCategory>LED Dimming</subCategory>
             </classification>
-
             <supportedBoards>
 				<name>FPB-RA4E2</name>
 				<projectDirectory>Smooth_LED_Lighting_FPB_RA4E2</projectDirectory>
@@ -120,7 +116,6 @@
 				<projectType>EXAMPLE</projectType>
 				<projectSourceType>CMAKE</projectSourceType>			
             </supportedBoards>
-
             <dependencies>
                 <dependency>R_GPT</dependency>
                 <dependency>R_DMAC</dependency>
