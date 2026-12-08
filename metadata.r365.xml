@@ -108,13 +108,15 @@
                 <subCategory>LED Dimming</subCategory>
             </classification>
             <supportedBoards>
-				<name>FPB-RA4E2</name>
-				<projectDirectory>Smooth_LED_Lighting_FPB_RA4E2</projectDirectory>
-				<toolchain >clang_arm</toolchain>
-				<toolchainVersion>21.1.1</toolchainVersion>
-				<artifactVersion>fsp_6.5.0</artifactVersion>
-				<projectType>EXAMPLE</projectType>
-				<projectSourceType>CMAKE</projectSourceType>			
+				<board>
+					<name>FPB-RA4E2</name>
+					<projectDirectory>Smooth_LED_Lighting_FPB_RA4E2</projectDirectory>
+					<toolchain >clang_arm</toolchain>
+					<toolchainVersion>21.1.1</toolchainVersion>
+					<artifactVersion>fsp_6.5.0</artifactVersion>
+					<projectType>EXAMPLE</projectType>
+					<projectSourceType>CMAKE</projectSourceType>
+				</board>				
             </supportedBoards>
             <dependencies>
                 <dependency>R_GPT</dependency>
